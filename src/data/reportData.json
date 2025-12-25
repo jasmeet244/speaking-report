@@ -1,0 +1,10 @@
+{
+  "studentName": "Jasmeet Kaur",
+  "overallScore": 7,
+  "skills": {
+    "pronunciation": 7,
+    "fluency": 6,
+    "vocabulary": 7,
+    "grammar": 6
+  }
+}
